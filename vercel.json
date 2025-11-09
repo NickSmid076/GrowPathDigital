@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_APP_ENV": "production"
+  },
+  "routes": [
+    { "handle": "filesystem" }
+  ],
+  "github": {
+    "silent": true
+  }
+}

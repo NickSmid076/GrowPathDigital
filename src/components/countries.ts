@@ -1,0 +1,15 @@
+export const countries = [
+  "United Kingdom",
+  "United States",
+  "Germany",
+  "France",
+  "Netherlands",
+  "Ireland",
+  "Spain",
+  "Italy",
+  "Belgium",
+  "Switzerland",
+  "Canada",
+  "Australia",
+  "Other",
+];
